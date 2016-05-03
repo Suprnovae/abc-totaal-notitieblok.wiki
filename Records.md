@@ -7,10 +7,10 @@ A record is a `price` and `description`. Initially we will assume that all recor
 The following properties are available for a record:
 
 * `price`: positive is income, negative is expense
-* `description`: optional description for the record
-* `datetime`: the date and time of the record
-* `attachment`: optional file uploaded with the record (most likely image)
-* `category`: optional category (e.g.: rent, advertising, hosting service, etc) for organisational purposes
+* `description` (optional): description for the record
+* `datetime`: the date and time of the record in _ISO 8601_
+* `attachment` (optional): path to file uploaded with the record (most likely PNG image) or `null`
+* `category` (optional): category (e.g.: rent, advertising, hosting service, etc) to be used for organisational purposes
 
 ## Example Data
 The following data is to be used during development to test whether the interfaces perform as expected.
@@ -22,7 +22,7 @@ The following data is to be used during development to test whether the interfac
 	},
 	"description": "1x seat for e-mail service",
 	"datetime": "2016-05-03T15:29:51-04:00",
-	"attachment": "",
+	"attachment": null,
 	"category": "internet services"
 }, {
 	"price": {
@@ -31,7 +31,7 @@ The following data is to be used during development to test whether the interfac
 	},
 	"description": "laptop",
 	"datetime": "2016-05-03T18:29:51-04:00",
-	"attachment": "",
+	"attachment": null,
 	"category": "tools"
 }, {
 	"price": {
@@ -40,7 +40,7 @@ The following data is to be used during development to test whether the interfac
 	},
 	"description": "consultancy services to Acme Corp",
 	"datetime": "2016-05-04T08:01:22-04:00",
-	"attachment": "",
+	"attachment": null,
 	"category": "consultancy"
 }, {
 	"price": {
@@ -49,7 +49,7 @@ The following data is to be used during development to test whether the interfac
 	},
 	"description": "airfare from NYC to Berlin",
 	"datetime": "2016-05-05T09:15:32-04:00",
-	"attachment": "",
+	"attachment": null,
 	"category": "travel"
 }, {
 	"price": {
@@ -58,7 +58,7 @@ The following data is to be used during development to test whether the interfac
 	},
 	"description": "meeting room for workshop",
 	"datetime": "2016-05-06T08:32:32+01:00",
-	"attachment": "",
+	"attachment": null,
 	"category": "office rent"
 }, {
 	"price": {
@@ -67,7 +67,7 @@ The following data is to be used during development to test whether the interfac
 	},
 	"description": "printing of worksheets",
 	"datetime": "2016-05-06T08:45:27+01:00",
-	"attachment": "",
+	"attachment": null,
 	"category": "office supplies"
 }, {
 	"price": {
@@ -76,7 +76,7 @@ The following data is to be used during development to test whether the interfac
 	},
 	"description": "travel to Amsterdam",
 	"datetime": "2016-05-06T13:35:12+01:00",
-	"attachment": "",
+	"attachment": null,
 	"category": "travel"
 }, {
 	"price": {
@@ -85,7 +85,7 @@ The following data is to be used during development to test whether the interfac
 	},
 	"description": "workshop fees",
 	"datetime": "2016-05-06T20:16:09+01:00",
-	"attachment": "",
+	"attachment": null,
 	"category": "consultancy"
 }, {
 	"price": {
@@ -94,7 +94,7 @@ The following data is to be used during development to test whether the interfac
 	},
 	"description": "invest in Experimenteel Bedrijfje BV",
 	"datetime": "2016-05-06T23:57:47+01:00",
-	"attachment": "",
+	"attachment": null,
 	"category": "investments"
 }, {
 	"price": {
@@ -103,7 +103,7 @@ The following data is to be used during development to test whether the interfac
 	},
 	"description": "consultancy to Example Company Inc",
 	"datetime": "2016-05-07T09:02:34+01:00",
-	"attachment": "",
+	"attachment": null,
 	"category": "investments"
 }, {
 	"price": {
@@ -112,7 +112,16 @@ The following data is to be used during development to test whether the interfac
 	},
 	"description": "bank fees",
 	"datetime": "2016-05-07T12:32:13+01:00",
-	"attachment": "",
+	"attachment": null,
 	"category": "financial services"
+}, {
+	"price": {
+		"currency": "EUR",
+		"value": 1251255.70
+	},
+	"description": "sold shares of Startup Ltd to Big Company Inc",
+	"datetime": "2016-05-13T23:11:45+01:00",
+	"attachment": null,
+	"category": "exit"
 }]
 ```
